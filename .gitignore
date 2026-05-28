@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor/IDE local files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files from the helper scripts during testing
+*.tmp

@@ -1,0 +1,20 @@
+{
+  "name": "svmclaw",
+  "version": "0.1.0",
+  "description": "Provision a Solana VPS on demand and pay for it in USDC over the x402 protocol. Per-VM billing on Solana mainnet; the wallet that signs the payment is the customer account.",
+  "author": "SVMClaw (https://claw.svmacc.tech)",
+  "license": "MIT",
+  "homepage": "https://github.com/svmacc/svmclaw-skill",
+  "tags": ["solana", "x402", "vps", "infra", "vm", "usdc", "agent-pays", "hermes", "openclaw"],
+  "compatibility": {
+    "agents": ["openclaw", "moltbot", "clawdbot", "hermes", "claude-code"],
+    "notes": "SKILL.md follows the Anthropic agent-skills spec (name + description frontmatter, markdown body) and is loaded as-is by all listed runtimes."
+  },
+  "endpoints": {
+    "create_vm": "POST https://api-claw.svmacc.tech/api/vm/agent/create",
+    "facilitator": "https://facilitator.svmacc.tech",
+    "treasury_wallet": "8pYBUtSEv1vfyN1uvW3ndRaK5gsMJ1bKJR8HpQdrr3rE",
+    "_notes": "These are correct at the time of release but you MUST read the live 402 challenge for the authoritative values; the treasury or facilitator may rotate."
+  },
+  "scripts": 2
+}
